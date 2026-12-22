@@ -2,18 +2,14 @@
   <a href="./README.md">English</a> · <strong>Español</strong>
 </div>
 
-<div align="center">
-  <h1>Miguel Marín</h1>
-  <p><strong>Desarrollador Full-Stack · Aprendiendo Ciberseguridad</strong></p>
-  <p>
-    <a href="https://miguelmarindev.com">
-      <img src="https://img.shields.io/badge/Portafolio-miguelmarindev.com-0F172A?style=flat-square" alt="Portafolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/miguelangelmarinmejia">
-      <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square" alt="LinkedIn" />
-    </a>
-  </p>
-</div>
+<p align="center">
+  <img src="./assets/banner.svg" alt="Miguel Marín — Desarrollador Full-Stack · Aprendiendo Ciberseguridad" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://miguelmarindev.com"><img src="https://img.shields.io/badge/Portafolio-miguelmarindev.com-0F172A?style=flat-square" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/miguelangelmarinmejia"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+</p>
 
 ## Sobre mí
 
