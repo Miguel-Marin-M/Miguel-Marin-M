@@ -1,6 +1,7 @@
 <div align="right">
   <a href="./README.md">English</a> · <strong>Español</strong>
 </div>
+<br/>
 
 <p align="center">
   <img src="./assets/banner.svg" alt="Miguel Marín — Desarrollador Full-Stack · Aprendiendo Ciberseguridad" width="100%" />
