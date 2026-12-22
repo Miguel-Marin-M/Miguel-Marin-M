@@ -43,12 +43,12 @@ Practicing fundamentals in authorized lab environments (**TryHackMe**):
 
 | Project | Focus | Description |
 | :--- | :--- | :--- |
-| [**scoutflow-ai**](https://github.com/Miguel-Marin-M/scoutflow-ai) | TypeScript | Automated AI diagnostic system for business process analysis |
-| [**sommet-docs**](https://github.com/Miguel-Marin-M/sommet-docs) | Web / E-commerce | E-commerce web platform for the Sommet brand |
-| [**raffles-management**](https://github.com/Miguel-Marin-M/raffles-management) | TypeScript | Web application for managing raffles |
-| [**sleep-metrics**](https://github.com/Miguel-Marin-M/sleep-metrics) | Python | Tool for tracking and analyzing sleep metrics |
-| [**cybersecurity-course**](https://github.com/Miguel-Marin-M/cybersecurity-course) | Python | Hands-on Python labs and exercises on cybersecurity fundamentals |
-| [**miguel-portfolio**](https://github.com/Miguel-Marin-M/miguel-portfolio) | TypeScript | Personal developer portfolio hosted at [miguelmarindev.com](https://miguelmarindev.com) |
+| [**sleep-metrics**](https://github.com/Miguel-Marin-M/sleep-metrics) | Next.js · FastAPI · PostgreSQL | Full-stack sleep analytics platform with weighted 0–100 scoring, habit correlations, and instant demo mode |
+| [**raffles-management**](https://github.com/Miguel-Marin-M/raffles-management) | Node.js · PostgreSQL · React PWA | Internal raffle management monorepo with concurrency-safe reservations, integration tests, and mobile-first PWA |
+| [**scoutflow-ai**](https://github.com/Miguel-Marin-M/scoutflow-ai) | Next.js · Gemini · Supabase | AI operational diagnostic simulator for analyzing workflows and generating digital proposals (Gemini API, n8n) |
+| [**miguel-portfolio**](https://github.com/Miguel-Marin-M/miguel-portfolio) | Next.js · Tailwind · Resend | Personal portfolio with custom zero-library ES/EN i18n, dark mode, and Resend contact API — [miguelmarindev.com](https://miguelmarindev.com) |
+| [**cybersecurity-course**](https://github.com/Miguel-Marin-M/cybersecurity-course) | Kali Linux · Security Labs | Lab portfolio covering networking, recon, OWASP Top 10, vulnerability assessment, defense, and hardening |
+| [**sommet-docs**](https://github.com/Miguel-Marin-M/sommet-docs) | Docs · E-commerce | Product documentation for Sommet, a streetwear e-commerce platform (catalog, sizing, orders, and internal admin) |
 
 ## Connect
 
