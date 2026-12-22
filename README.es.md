@@ -1,0 +1,60 @@
+<div align="right">
+  <a href="./README.md">English</a> · <strong>Español</strong>
+</div>
+
+<div align="center">
+  <h1>Miguel Marín</h1>
+  <p><strong>Desarrollador Full-Stack · Aprendiendo Ciberseguridad</strong></p>
+  <p>
+    <a href="https://miguelmarindev.com">
+      <img src="https://img.shields.io/badge/Portafolio-miguelmarindev.com-0F172A?style=flat-square" alt="Portafolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/miguelangelmarinmejia">
+      <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square" alt="LinkedIn" />
+    </a>
+  </p>
+</div>
+
+## Sobre mí
+
+Desarrollador full-stack enfocado en crear aplicaciones web modernas con **JavaScript/TypeScript** y **Python**, respaldadas por bases de datos relacionales y APIs limpias. En los últimos meses también me he estado formando en **ciberseguridad** mediante laboratorios prácticos para entender cómo fallan los sistemas y cómo construir software más seguro.
+
+- Ubicado en **Medellín, Colombia**
+- Estudiante de **Ingeniería de Sistemas** en la Universidad EAFIT
+- **Técnico Laboral en Auxiliar en Desarrollo de Software**
+- Práctica continua en entornos de laboratorio controlados
+
+## Stack Tecnológico
+
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Lenguajes** | ![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=3178C6) ![Java](https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=ED8B00) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-1E293B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![HTML5](https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css&logoColor=1572B6) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![JWT](https://img.shields.io/badge/JWT-1E293B?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF) |
+| **Bases de datos y ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1) ![Prisma](https://img.shields.io/badge/Prisma-1E293B?style=flat-square&logo=prisma&logoColor=FFFFFF) ![Supabase](https://img.shields.io/badge/Supabase-1E293B?style=flat-square&logo=supabase&logoColor=3FCF8E) |
+| **Herramientas y labs** | ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032) ![Linux CLI](https://img.shields.io/badge/Linux%20CLI-1E293B?style=flat-square&logo=linux&logoColor=FCC624) ![TryHackMe](https://img.shields.io/badge/TryHackMe-1E293B?style=flat-square&logo=tryhackme&logoColor=C11111) |
+
+## Aprendizaje en Ciberseguridad
+
+Practicando fundamentos en entornos de laboratorio autorizados (**TryHackMe**):
+
+- **Linux CLI y fundamentos de terminal:** Navegación de sistemas, gestión de permisos y automatización desde línea de comandos.
+- **Escaneo y reconocimiento de redes:** Descubrimiento de hosts, escaneo de puertos y enumeración de servicios.
+- **Análisis de vulnerabilidades:** Búsqueda, investigación y evaluación de fallos de seguridad comunes.
+- **Scripting de exploits / PoC:** Desarrollo de pruebas de concepto en **Python** y práctica con **Metasploit** en laboratorios.
+
+## Proyectos Destacados
+
+| Proyecto | Enfoque | Descripción |
+| :--- | :--- | :--- |
+| [**scoutflow-ai**](https://github.com/Miguel-Marin-M/scoutflow-ai) | TypeScript | Sistema automatizado de diagnóstico con IA para análisis de procesos empresariales |
+| [**sommet-docs**](https://github.com/Miguel-Marin-M/sommet-docs) | Web / E-commerce | Plataforma web de e-commerce para la marca Sommet |
+| [**raffles-management**](https://github.com/Miguel-Marin-M/raffles-management) | TypeScript | Aplicación web para la gestión de rifas |
+| [**sleep-metrics**](https://github.com/Miguel-Marin-M/sleep-metrics) | Python | Herramienta para el registro y análisis de métricas de sueño |
+| [**cybersecurity-course**](https://github.com/Miguel-Marin-M/cybersecurity-course) | Python | Prácticas y ejercicios en Python sobre fundamentos de ciberseguridad |
+| [**miguel-portfolio**](https://github.com/Miguel-Marin-M/miguel-portfolio) | TypeScript | Portafolio personal disponible en [miguelmarindev.com](https://miguelmarindev.com) |
+
+## Contacto
+
+- **Portafolio:** [miguelmarindev.com](https://miguelmarindev.com)
+- **LinkedIn:** [linkedin.com/in/miguelangelmarinmejia](https://www.linkedin.com/in/miguelangelmarinmejia)
